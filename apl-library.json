@@ -1,0 +1,20 @@
+{
+  "name": "akquant",
+  "package": "akquant",
+  "version": "1.0.0",
+  "title": "مكتبة akquant — مكتبة akquant للغة APL للغة APL",
+  "description": "مكتبة akquant للغة APL. كلمات عربية للغة APL تلف حزمة akquant.",
+  "entry": "akquant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "akquant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "akquant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-akquant"
+}
