@@ -3,7 +3,7 @@
  "package": "akquant",
  "version": "1.0.0",
  "title": "مكتبة akquant للغة APL",
- "description": "مكتبة akquant للغة APL. كلمات عربية للغة APL تلف حزمة akquant.",
+ "description": "إطار للتداول الكمي بأسماء عربية: إعدادات الاختبار الرجعي، وخيارات السوق الصيني، وحساب الانزلاق.",
  "entry": "akquant_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
